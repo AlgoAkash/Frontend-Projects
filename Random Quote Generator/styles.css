@@ -1,0 +1,104 @@
+/* Import a modern font */
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap');
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Orbitron', sans-serif;
+    background: #0f172a;
+    /* Dark navy background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: #fff;
+    overflow: hidden;
+}
+
+#quote-container {
+    text-align: center;
+    max-width: 90%;
+    padding: 20px;
+    background: rgba(15, 23, 42, 0.9);
+    /* Semi-transparent navy */
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.6);
+}
+
+#quote {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+    color: #38bdf8;
+    /* Neon cyan */
+    text-shadow: 0 0 8px #38bdf8;
+}
+
+#author {
+    font-size: 1.2rem;
+    font-style: italic;
+    margin-bottom: 25px;
+    color: #f472b6;
+    /* Neon magenta */
+    text-shadow: 0 0 8px #f472b6;
+}
+
+#new-quote {
+    font-size: 1rem;
+    font-weight: 700;
+    padding: 12px 30px;
+    color: #fff;
+    background: linear-gradient(90deg, #38bdf8, #f472b6);
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+
+#new-quote:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.5);
+}
+
+/* Media Queries for Responsiveness */
+
+/* Small devices (smartphones) */
+@media (max-width: 600px) {
+    #quote-container {
+        max-width: 95%;
+        padding: 15px;
+    }
+
+    #quote {
+        font-size: 1.5rem;
+    }
+
+    #author {
+        font-size: 1rem;
+    }
+
+    #new-quote {
+        font-size: 0.9rem;
+        padding: 10px 20px;
+    }
+}
+
+/* Fading animation for quotes */
+.fade {
+    animation: fade-in 0.8s ease-in-out;
+}
+
+@keyframes fade-in {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

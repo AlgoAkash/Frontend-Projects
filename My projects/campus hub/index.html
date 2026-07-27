@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Campus Hub</h1>
+        <nav>
+            <a href="#notes">Notes</a>
+            <a href="#calendar">Events</a>
+            <a href="#map">Campus Map</a>
+            <a href="#timer">Study Timer</a>
+            <a href="#help">Help</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="notes">
+            <h2>Notes Organizer</h2>
+            <textarea id="noteInput" placeholder="Type your notes here..."></textarea>
+            <button onclick="saveNote()">Save Note</button>
+            <div id="savedNotes"></div>
+        </section>
+
+        <section id="calendar">
+            <h2>Events Calendar</h2>
+            <div id="calendarDisplay">
+                <!-- Calendar events will appear here -->
+            </div>
+        </section>
+
+        <section id="map">
+            <h2>Campus Map</h2>
+            <div class="map-container">
+                <img src="1.jpg" alt="AKGEC Campus Map" id="campusMapImage">
+            </div>
+            <div id="locationInfo" class="location-info">
+                <button onclick="closeLocationInfo()">✕</button>
+                <p id="locationDescription"></p>
+            </div>
+        </section>
+
+        <section id="timer">
+            <h2>Study Timer</h2>
+            <div id="timerDisplay">00:00</div>
+            <button onclick="startTimer()">Start</button>
+            <button onclick="pauseTimer()">Pause</button>
+            <button onclick="resetTimer()">Reset</button>
+        </section>
+
+        <section id="help">
+            <h2>Student Helpline</h2>
+            <form id="helpForm" onsubmit="submitForm(event)">
+                <input type="text" id="name" placeholder="Your Name" required>
+                <input type="email" id="email" placeholder="Your Email" required>
+                <textarea id="message" placeholder="Your Message" required></textarea>
+                <button type="submit">Submit</button>
+            </form>
+            <div id="formMessage"></div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
